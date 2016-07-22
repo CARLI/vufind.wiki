@@ -5,7 +5,7 @@ Numbers represent Issues in https://github.com/CARLI/vufind/issues
 Added three new I-Share libraries BHC, MLS, SSC #125  
 
 **20160701**  
-Removed default call number search and sort functions because they use call numbers in bibliographic records, not in MFHDs#56  
+Removed default call number search and sort functions because they use call numbers in bibliographic records, not in MFHDs #56  
 Enabled Syndetics subscriptions for cover images, author notes, first chapters (excerpts), and reviews #61  
 Added Advanced search page choice of local or I-Share #63  
 
