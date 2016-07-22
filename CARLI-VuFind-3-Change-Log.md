@@ -1,5 +1,3 @@
-# CARLI VuFind 3 Change Log  
-
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
 
