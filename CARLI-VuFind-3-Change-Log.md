@@ -46,6 +46,3 @@ Changed default green background color to white #3
 
 **20160426**  
 Shielded the characters entered in the Last Name box #33  
-
-**Previous development work and improvements:**  
-_Coming Soon_ 
