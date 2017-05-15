@@ -2,6 +2,7 @@ Numbers represent Issues in https://github.com/CARLI/vufind/issues
 
 **20170515**  
 * Implemented the VoyagerRestful driver to provide complete UB functionality and better data display handling.  
+* Customization of local catalog banners and colors (based on existing VuFind 0.6 customizations).
 * Indexed MFHD Call Number data to enable call number searching and browsing #108  
 * Indexed MFHD Location data to enable location name display and facet #108  
 * Implemented CARLI's custom Format configurations already in use in VuFind 0.6 #111  
