@@ -9,7 +9,7 @@ Numbers represent Issues in https://github.com/CARLI/vufind/issues
 * Changed Format "Film" to "Reel-to-Reel" #148  
 * Removed "Languages" dropdown #133 
 * Created I-Share-branded view for general searching and ILLINET Libraries #32  
-* Configured "Email this" option #139  
+* Reconfigured "Email this" option #139  
 * Configured "Multiple Call Numbers" display in results #140  
 * Disabled comments tab #141  
 * Hid the three prominent "Browse by" options on the main search page #142  
