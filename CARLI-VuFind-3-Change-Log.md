@@ -6,7 +6,7 @@ Numbers represent Issues in https://github.com/CARLI/vufind/issues
 * Indexed MFHD Location data to enable location name display and facet #108  
 * Implemented CARLI's custom Format configurations already in use in VuFind 0.6 #111  
 * Added new Format options for Braille and Large Print #147  
-* Changed Format "Film" to "Reel-to-Reel" #148  
+* Changed name of Format "Film" to "Reel-to-Reel" #148  
 * Removed "Languages" dropdown #133 
 * Created I-Share-branded view for general searching and ILLINET Libraries #32  
 * Reconfigured "Email this" option #139  
