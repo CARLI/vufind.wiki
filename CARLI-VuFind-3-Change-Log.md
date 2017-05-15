@@ -1,22 +1,22 @@
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
 **20170515**  
-Implemented the VoyagerRestful driver to provide complete UB functionality and better data display handling.  
-Indexed MFHD Call Number data to enable call number searching and browsing #108  
-Indexed MFHD Location data to enable location name display and facet #108  
-Implemented CARLI's custom Format configurations already in use in VuFind 0.6 #111  
-Added new Format options for Braille and Large Print #147  
-Changed Format "Film" to "Reel-to-Reel" #148  
-Removed "Languages" dropdown #133 
-Created I-Share-branded view for general searching and ILLINET Libraries #32  
-Configured "Email this" option #139  
-Configured "Multiple Call Numbers" display in results #140  
-Disabled comments tab #141  
-Hid the three prominent "Browse by" options on the main search page #142  
-Randomized display of holdings list in I-Share (was formerly alphabetical) #171  
-Local Items listed first in I-Share display when user is logged in #68  
-Call number added to the search results display list in local catalogs #52  
-Location added to the search results display list in local catalogs #64  
+* Implemented the VoyagerRestful driver to provide complete UB functionality and better data display handling.  
+* Indexed MFHD Call Number data to enable call number searching and browsing #108  
+* Indexed MFHD Location data to enable location name display and facet #108  
+* Implemented CARLI's custom Format configurations already in use in VuFind 0.6 #111  
+* Added new Format options for Braille and Large Print #147  
+* Changed Format "Film" to "Reel-to-Reel" #148  
+* Removed "Languages" dropdown #133 
+* Created I-Share-branded view for general searching and ILLINET Libraries #32  
+* Configured "Email this" option #139  
+* Configured "Multiple Call Numbers" display in results #140  
+* Disabled comments tab #141  
+* Hid the three prominent "Browse by" options on the main search page #142  
+* Randomized display of holdings list in I-Share (was formerly alphabetical) #171  
+* Local Items listed first in I-Share display when user is logged in #68  
+* Call number added to the search results display list in local catalogs #52  
+* Location added to the search results display list in local catalogs #64  
 
 **20160721**  
 Added three new I-Share libraries BHC, MLS, SSC #125  
