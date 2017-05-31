@@ -1,5 +1,9 @@
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20170531**
+* Updated to VuFind 3 version 3.1.3 #180  
+* Added "All I-Share Libraries" to the start page drop-down list #176  
+
 **20170515**  
 * Implemented the VoyagerRestful driver to provide complete UB functionality and better data display handling.  
 * Customization of local catalog banners and colors (based on existing VuFind 0.6 customizations).
