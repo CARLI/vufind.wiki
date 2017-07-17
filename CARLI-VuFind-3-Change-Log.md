@@ -1,5 +1,12 @@
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20170712**
+* Change email address in "System Under Maintenance" message #181  
+* call number option in "Browse Alphabetically" is mislabeled with (LC) #166  
+* Change error message when record cannot be displayed #158  
+* 035 field display links in I-Share results list are confusing #41  
+* UB items cannot be renewed #206  
+
 **20170531**
 * Updated to VuFind 3 version 3.1.3 #180  
 * Added "All I-Share Libraries" to the start page drop-down list #176  
