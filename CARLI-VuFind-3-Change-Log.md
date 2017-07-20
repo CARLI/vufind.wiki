@@ -11,7 +11,7 @@ Numbers represent Issues in https://github.com/CARLI/vufind/issues
 Removed 049 $u nouc records from I-Share union catalog #153
 
 **20170630**  
-Corrected fatal bug in solrmarc; reran complete exports from Voyager; reindexed all local catalogs so that all records are now in local catalogs #188
+Corrected critical bug in solrmarc; reran complete exports from Voyager; reindexed all local catalogs so that all records are now in local catalogs #188
 
 **20170620**  
 CARLI eBooks now display with holdings in the I-Share union catalog and all local catalogs #174
