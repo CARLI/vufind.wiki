@@ -7,6 +7,15 @@ Numbers represent Issues in https://github.com/CARLI/vufind/issues
 * 035 field display links in I-Share results list are confusing #41  
 * UB items cannot be renewed #206  
 
+**20170705**  
+Removed 049 $u nouc records from I-Share union catalog #153
+
+**20170630**  
+Corrected fatal bug in solrmarc; reran complete exports from Voyager; reindexed all local catalogs so that all records are now in local catalogs #188
+
+**20170620**  
+CARLI eBooks now display with holdings in the I-Share union catalog and all local catalogs #174
+
 **20170531**
 * Updated to VuFind 3 version 3.1.3 #180  
 * Added "All I-Share Libraries" to the start page drop-down list #176  
@@ -29,6 +38,10 @@ Numbers represent Issues in https://github.com/CARLI/vufind/issues
 * Local Items listed first in I-Share display when user is logged in #68  
 * Call number added to the search results display list in local catalogs #52  
 * Location added to the search results display list in local catalogs #64  
+* UB Fines/Fees not showing in Your Account Fines section #168  
+* Turned on Shibboleth authentication in place of Last Name/Barcode for UIC, UIS, UIU, and MIL  
+* Local view showing UC content in Alphabrowse #185, Alphabrowse does not work #53  
+* Corrected problem with malformed bound-withs #143
 
 **20160721**  
 Added three new I-Share libraries BHC, MLS, SSC #125  
