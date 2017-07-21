@@ -4,7 +4,7 @@ Numbers represent Issues in https://github.com/CARLI/vufind/issues
 * Change email address in "System Under Maintenance" message #181  
 * call number option in "Browse Alphabetically" is mislabeled with (LC) #166  
 * Change error message when record cannot be displayed #158  
-* 035 field display links in I-Share results list are confusing #41  
+* Removed 035 field display links in I-Share results list #41  
 * UB items cannot be renewed #206  
 
 **20170705**  
