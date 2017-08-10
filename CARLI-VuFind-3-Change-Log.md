@@ -1,5 +1,24 @@
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20170810** 
+* Calls to SFX not using ISSN in search #205  
+* Block/Suspension messages do not show to which library they were applied #230  
+* Suspension at non-home library should not prevent transactions at all libraries #213  
+* SFX "Get full text" links appear in I-Share /all/vf/ Results List but do not work #198  
+* More export options #197  
+* Location translation files automated #241  
+* Syndetic Subscriptions updated for FY18 #228  
+* SFX Library subscriptions update for FY18 #229  
+* Replaced "No Image Available" gif with blank image #103  
+* Sort Call Number search results by call number rather than relevance #190  
+* 856 fields display links in the results list but should not display in I-Share view /all/vf* #54  
+* Request Item link suppressed for libraries that do not support local requests #59  
+* Display SFX (OpenURL) link settings to be in holdings data #152  
+* Improved 856 field display to use $3 $y and $z properly #192  
+
+**20170801**  
+Upgraded to latest version of VuFind 3: 3.1.4 #237
+
 **20170712**
 * Change email address in "System Under Maintenance" message #181  
 * call number option in "Browse Alphabetically" is mislabeled with (LC) #166  
