@@ -15,6 +15,7 @@ Numbers represent Issues in https://github.com/CARLI/vufind/issues
 * Request Item link suppressed for libraries that do not support local call slip requests #59  
 * SFX (OpenURL) links display in holdings data #152  
 * Improved 856 field display to use $3 $y and $z properly #192  
+* One MFHD with holdings displays twice as if two MFHDs #203  
 
 **20170801**  
 Upgraded to latest version of VuFind 3: 3.1.4 #237
