@@ -1,5 +1,11 @@
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20170824**  
+* Turned off search box autocomplete feature #209  
+* Added new "Narrow Search" facet Topic #200  
+* In Results list, changed red "Checked Out" indicator wording to "Not Available" #173  
+* Corrected typo to display Index data in MFHD 868 fields #151  
+
 **20170810** 
 * Calls to SFX not using ISSN in search #205  
 * Block/Suspension messages  show to which library they were applied #230  
