@@ -1,5 +1,8 @@
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20170901**
+* Author-related search redirects from record page don't work #256  
+
 **20170824**  
 * Turned off search box autocomplete feature #209  
 * Added new "Narrow Search" facet Topic #200  
