@@ -1,4 +1,12 @@
+### "VuFind 3" is now "New VuFind" version 4.1!
+
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
+
+**20171212**  
+* Version 4.1 PRODUCTION server launched at [https://i-share.carli.illinois.edu](https://i-share.carli.illinois.edu)  
+
+**20121208**  
+* Version 4.1 TEST server launched at [https://i-share-test.carli.illinois.edu](https://i-share-test.carli.illinois.edu)  
 
 **20170901**
 * Author-related search redirects from record page don't work #256  
