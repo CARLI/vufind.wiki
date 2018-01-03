@@ -2,8 +2,21 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20171221**  
+* SFX "Get full text" links again showing on record page #279  
+* Item statuses "Discharged", "Cataloging Review", and "Circulation Review" display as "Available" and can be requested #240  
+* Item pickup location during request now defaults to the user's home institution #89  
+* "Preferred Library" location at your home library selected in Your Account now honored #89  
+* "Holds and Recalls" section removed from Your Account #259  
+* The reply-to email address for emailed and texted records is now reply-to@carli.illinois.edu #266  
+* Changed "Interlibrary Loan" wording from display when no requests in Your Account #157  
+* "Request Item" link now appears even when user is not logged in #215
+* Custom SFX buttons now appear instead of "Get full text" link #146  
+
 **20171212**  
 * Version 4.1 PRODUCTION server launched at [https://i-share.carli.illinois.edu](https://i-share.carli.illinois.edu)  
+* CD-ROM format facet added #244  
+* New CARLI custom index definitions that are more in line with our traditional VuFind 0.6 indexes
 
 **20121208**  
 * Version 4.1 TEST server launched at [https://i-share-test.carli.illinois.edu](https://i-share-test.carli.illinois.edu)  
