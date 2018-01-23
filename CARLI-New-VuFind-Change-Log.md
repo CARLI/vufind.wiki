@@ -16,7 +16,9 @@ Numbers represent Issues in https://github.com/CARLI/vufind/issues
 **20171212**  
 * Version 4.1 PRODUCTION server launched at [https://i-share.carli.illinois.edu](https://i-share.carli.illinois.edu)  
 * CD-ROM format facet added #244  
-* New CARLI custom index definitions that are more in line with our traditional VuFind 0.6 indexes
+* New CARLI custom index definitions that are more in line with our traditional VuFind 0.6 indexes  
+* "All Fields" expanded to search 010-999 MARC fields instead of 100-900 #226  
+* OCLC numbers can be searched with "All Fields" or type=oclc_num #138  
 
 **20121208**  
 * Version 4.1 TEST server launched at [https://i-share-test.carli.illinois.edu](https://i-share-test.carli.illinois.edu)  
