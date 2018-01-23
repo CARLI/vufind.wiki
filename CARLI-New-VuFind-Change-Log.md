@@ -2,6 +2,9 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20180116**  
+* Built-in API available for local and I-Share union catalogs in TEST #272  
+
 **20171221**  
 * SFX "Get full text" links again showing on record page #279  
 * Item statuses "Discharged", "Cataloging Review", and "Circulation Review" display as "Available" and can be requested #240  
