@@ -8,7 +8,7 @@ Numbers represent Issues in https://github.com/CARLI/vufind/issues
 * Item pickup location during request now defaults to the user's home institution #89  
 * "Preferred Library" location at your home library selected in Your Account now honored #89  
 * "Holds and Recalls" section removed from Your Account #259  
-* The reply-to email address for emailed and texted records is now reply-to@carli.illinois.edu #266  
+* The reply-to email address for emailed and texted records is now noreply@ carli.illinois.edu #266  
 * Changed "Interlibrary Loan" wording from display when no requests in Your Account #157  
 * "Request Item" link now appears even when user is not logged in #215
 * Custom SFX buttons now appear instead of "Get full text" link #146  
