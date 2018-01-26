@@ -2,6 +2,9 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20180125**  
+* Institution names with & in I-Share Narrow Search list now display correctly #170  
+
 **20180116**  
 * Built-in API available for local and I-Share union catalogs in TEST #272  
 
