@@ -3,7 +3,7 @@
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
 **20180130**  
-* Space added below page content and above CARLI footer #270  
+* Space added below page content and above CARLI footer #290  
 
 **20180125**  
 * Institution names with & in I-Share Narrow Search list now display correctly #170  
