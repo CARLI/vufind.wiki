@@ -2,7 +2,7 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
-**20180202**. 
+**20180202**  
 * Visually differentiated the Institution name and Location text in Holdings tab #208  
 
 **20180130**  
