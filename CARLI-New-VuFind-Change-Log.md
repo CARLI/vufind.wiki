@@ -3,7 +3,10 @@
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
 **20180202**  
-* Visually differentiated the Institution name and Location text in Holdings tab #208  
+* Visually differentiated the Institution name and Location text in Holdings tab #208 
+* Improved truncation in 'text me' function to avoid cutting off the URL #154  
+* Changed wording of 'Cancel selected requests' page to remove term 'Interlibrary Loan' #156  
+* Added informative note to Holdings tab area when there are no holdings to display #239  
 
 **20180130**  
 * Space added below page content and above CARLI footer #290  
