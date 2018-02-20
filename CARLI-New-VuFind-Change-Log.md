@@ -2,6 +2,14 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20180220**  
+* Added option to exclude HathiTrust records from results for I-Share libraries that have included the collection in their local catalog #95  
+* Added "Journal Title" to drop down list of search options #268  
+* Removed "Suggested Topics" from top of results list #76  
+* Removed LC call number limit from Advanced Search page #164  
+* Adjusted Copy number displaying in Holdings tab to be copy number as found in the Voyager Item Record #169  
+* Removed blank cover images from Requested Items list #260  
+
 **20180202**  
 * Visually differentiated the Institution name and Location text in Holdings tab #208 
 * Improved truncation in 'text me' function to avoid cutting off the URL #154  
