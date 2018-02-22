@@ -2,6 +2,9 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20180222**  
+* the /all/vf-xxx catalogs now use 'carli' theme instead of the institution's theme  
+
 **20180220**  
 * Added option to exclude HathiTrust records from results for I-Share libraries that have included the collection in their local catalog #95  
 * Added "Journal Title" to drop down list of search options #268  
