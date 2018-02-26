@@ -2,6 +2,12 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20180223**  
+* A library's custom Login text now displays in /all/vf-xxx/ #295  
+* Added a line of explanatory usage text to the New Items page #289  
+* Removed New Items link from I-Share union catalog #255  
+* Removed Course Reserves link from I-Share union catalog #254  
+
 **20180222**  
 * the /all/vf-xxx catalogs now use 'carli' theme instead of the institution's theme  
 
