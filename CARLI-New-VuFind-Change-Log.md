@@ -2,6 +2,10 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20180227**  
+* Turned off the "Author Results" above the search results list #78  
+* Renamed "Date Descending" to "Newest First" and renamed "Date Ascending" to "Oldest First" #77  
+
 **20180223**  
 * A library's custom Login text now displays in /all/vf-xxx/ #295  
 * Added a line of explanatory usage text to the New Items page #289  
