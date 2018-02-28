@@ -2,6 +2,10 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20180228**  
+* Results page for "Browse Alphabetically by call number" no longer says LC in heading #250  
+* Call number option in "Browse the Catalog" redirects to "Browse Alphabetically" By Call Number option #163  
+
 **20180227**  
 * Turned off the "Author Results" above the search results list #78  
 * Renamed "Date Descending" to "Newest First" and renamed "Date Ascending" to "Oldest First" #77  
