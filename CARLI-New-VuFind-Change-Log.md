@@ -2,6 +2,10 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20180323**  
+* Adjusted Copy number displaying in Holdings tab to be copy number as found in the MFHD 852 $t instead of Voyager Item Record #299  
+* Set default location of Preferred (pick-up) Library in Your Account to be the default as found Voyager SysAdmin until it is changed by the user. #294  
+
 **20180228**  
 * Results page for "Browse Alphabetically by call number" no longer says LC in heading #250  
 * Call number option in "Browse the Catalog" redirects to "Browse Alphabetically" By Call Number option #163  
