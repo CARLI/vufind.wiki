@@ -2,6 +2,14 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20180404**  
+* Voyager Location Limit Groups implemented in local catalogs #42  
+* “Hide eResources to which I don’t have access” option implemented in I-Share catalog views #81  
+* Call Number option in "Browse the Catalog" removed from I-Share catalog views #163  
+* Multiple MFHDs are no longer grouping together in display if in the same location; each MFHD displays independently now #246  
+* Parsing problems of MFHD holdings data bug fixed #247  
+* Suppressed Course Reserves bibs no longer display in general search results #302  
+
 **20180323**  
 * Adjusted Copy number displaying in Holdings tab to be copy number as found in the MFHD 852 $t instead of Voyager Item Record #299  
 * Set default location of Preferred (pick-up) Library in Your Account to be the default as found Voyager SysAdmin until it is changed by the user. #294  
