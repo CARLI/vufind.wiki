@@ -10,6 +10,9 @@ Numbers represent Issues in https://github.com/CARLI/vufind/issues
 * Parsing problems of MFHD holdings data bug fixed #247  
 * Suppressed Course Reserves bibs no longer display in general search results #302  
 
+**20180402**  
+* Built-in API enabled on production for all local catalogs and the I-Share union catalog  
+
 **20180323**  
 * Adjusted Copy number displaying in Holdings tab to be copy number as found in the MFHD 852 $t instead of Voyager Item Record #299  
 * Set default location of Preferred (pick-up) Library in Your Account to be the default as found Voyager SysAdmin until it is changed by the user. #294  
