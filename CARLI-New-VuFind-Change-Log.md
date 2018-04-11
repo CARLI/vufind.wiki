@@ -2,6 +2,10 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20180411**  
+* Alternative login method for user without single sign-on credentials #214  
+* Staff at single sign-on-enabled libraries can use alternative login method to troubleshoot user accounts #296  
+
 **20180404**  
 * Voyager Location Limit Groups implemented in local catalogs #42  
 * “Hide eResources to which I don’t have access” option implemented in I-Share catalog views #81  
