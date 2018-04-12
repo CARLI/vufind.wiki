@@ -2,6 +2,9 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20180412**  
+* Option to customize "Local Catalog Only" drop-down menu text in Search box area now available #270  
+
 **20180411**  
 * Alternative login method for user without single sign-on credentials #214  
 * Staff at single sign-on-enabled libraries can use alternative login method to troubleshoot user accounts #296  
