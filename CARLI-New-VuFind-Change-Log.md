@@ -2,6 +2,12 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20180420**  
+* Added filter/limit to exclude Electronic and/or Microfilm from results to Results page and Advanced Search page #80  
+* Removed inactive Course Reserves lists #258  
+* Incorrect wording "Add to Favorites" changed to "Save to List" #301  
+* Changed wording in additional places to remove phrase "Interlibrary Loan" #309  
+
 **20180412**  
 * Option to customize "Local Catalog Only" drop-down menu text in Search box area now available #270  
 
@@ -49,7 +55,7 @@ Numbers represent Issues in https://github.com/CARLI/vufind/issues
 **20180202**  
 * Visually differentiated the Institution name and Location text in Holdings tab #208 
 * Improved truncation in 'text me' function to avoid cutting off the URL #154  
-* Changed wording of 'Cancel selected requests' page to remove term 'Interlibrary Loan' #156  
+* Changed wording of 'Cancel selected requests' page to remove phrase 'Interlibrary Loan' #156  
 * Added informative note to Holdings tab area when there are no holdings to display #239  
 
 **20180130**  
