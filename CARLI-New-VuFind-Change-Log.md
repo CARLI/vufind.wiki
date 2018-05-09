@@ -2,6 +2,9 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20180504**  
+* Updated number of libraries in footer to 90 #310  
+
 **20180420**  
 * Added filter/limit to exclude Electronic and/or Microfilm from results to Results page and Advanced Search page #80  
 * Removed inactive Course Reserves lists #258  
