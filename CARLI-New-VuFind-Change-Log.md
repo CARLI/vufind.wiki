@@ -2,6 +2,15 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20180521**  
+* Implemented a separate method for call slip requests; no longer uses UB method for all requests #318  
+* The section of the Holdings tab formerly labeled "Internet" no longer displays Bib 856 data #317  
+* "Internet" label of the Holdings tab removed from display #314  
+* Chronology data from Voyager Item record now displaying in holdings #313  
+
+**20180517**  
+* Updated number of libraries on splash page to 90 #315  
+
 **20180504**  
 * Updated number of libraries in footer to 90 #310  
 
