@@ -5,7 +5,6 @@ Numbers represent Issues in https://github.com/CARLI/vufind/issues
 **20180531**  
 * "Browse Alphabetically" index regenerated to provide improved consolidation of headings due to the removal of trailing punctuation, author searches now display titles associated with them, and dashes have been added between levels of headings in subject heading displays #287  
 * Location Limit Groups in the "Narrow Search" sidebar now sort alphabetically instead of randomly #327  
-* 
 
 **20180521**  
 * Implemented a separate method for call slip requests; no longer uses UB method for all requests #318  
