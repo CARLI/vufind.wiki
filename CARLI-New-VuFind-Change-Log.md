@@ -2,6 +2,21 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20180620**  
+* Default pick-up location for library was not being honored #333  
+* Removes the Cite-Text-Email-Export-Save functions at the top of the record in the union catalog views #322  
+* Added more export options to My List #306  
+* Enabled ability to select multiple search results for same action #300  
+* Presence of bib 856 field no longer suppresses Available/Checked Out indicator in results list #207. 
+
+**20180619**  
+* Items at libraries that don't allow local requests now say "Available" instead of "Not Charged" #298  
+* Improved the "Saved Searches" label in Your Account to say "Recent and Saved Searches" #316  
+
+**20180612**  
+* RETURNDATE not providing useful information in Holdings tab display SQL #334  
+* Strip punctuation from ends of *_facet fields in I-Share union catalog #319  
+
 **20180607**  
 * Punctuation stripped from ends of Narrow Search facet fields #319  
 * Default pick-up location for library was not being honored #333  
