@@ -2,6 +2,9 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20180706**  
+* Now single sign-on libraries can customize the "Library Catalog Profile" page #305  
+
 **20180620**  
 * Default pick-up location for library was not being honored #333  
 * Removes the Cite-Text-Email-Export-Save functions at the top of the record in the union catalog views #322  
