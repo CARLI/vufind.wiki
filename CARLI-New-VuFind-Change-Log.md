@@ -3,7 +3,7 @@
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
 **20180723**  
-* The status "Live Status Unavailable" was removed from display #161  
+* The status "Live Status Unavailable" was removed from results page display #161  
 * Syndetics subscriptions for FY19 updated #360  
 
 **20180706**  
