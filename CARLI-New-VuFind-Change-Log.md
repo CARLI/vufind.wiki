@@ -2,6 +2,15 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20180810**  
+* Green accents left over from default out-of-the-box color scheme removed #297  
+
+**20180809**
+* Anonymized OPAC logs posted on CARLI website and being deleted after 60 days #261  
+
+**201800725**
+* Removed remaining gray box former "Live Status Unavailable" notification on Results page #357  
+
 **20180723**  
 * The status "Live Status Unavailable" was hidden from results page display #161  
 * Syndetics subscriptions for FY19 updated #360  
