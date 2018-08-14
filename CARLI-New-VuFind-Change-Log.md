@@ -2,6 +2,13 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20180813**  
+* Ampersands display correctly in pick-up library list again #292  
+* Chronology data from Voyager Item record now displaying in holdings again #313  
+* Item lists in the Holdings tab truncated to display the first 5 with "View More Items" link #233  
+* SFX button now only displays when title is active in SFX instead of whenever an ISSN is present #335 
+* [Phase 1 of Request functionality enhancements](https://www.carli.illinois.edu/improved-request-functionality-new-vufind-catalog) #43  
+
 **20180810**  
 * Green accents left over from default out-of-the-box color scheme removed #297  
 
