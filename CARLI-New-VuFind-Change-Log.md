@@ -2,6 +2,11 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20180815**  
+* Parsing and display problems in MFHD holdings data corrected #247  
+* E-Item links from Course Reserves now display in holdings #167  
+* Banners with image maps now scale properly in native responsive design of site #271  
+
 **20180813**  
 * Ampersands display correctly in pick-up library list again #292  
 * Chronology data from Voyager Item record now displaying in holdings again #313  
