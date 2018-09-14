@@ -2,6 +2,9 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20180913**. 
+* Upgraded to version 4.1.3 #365  
+
 **20180830**  
 * Problem fixed in Internet Explorer browser that prevented "Request This Item" link from showing the Request pop-up box #375  
 * Single Sign-On users now automatically prompted to profile account with Voyager barcode if logged in before requesting #372  
