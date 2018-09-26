@@ -2,7 +2,18 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
-**20180913**. 
+**20180925**  
+* Item status "Charged" now displays as "Checked Out" #344  
+* Items on the Checked Out Items page can now be sorted! #274  
+* Adjusted hierarchy of Item statuses that display in the Holdings tab #172  
+
+**20180919**  
+* Added note to New Items page that only last 1000 items will display #380  
+
+**20180918**  
+* Removed SFX buttons for libraries that no longer have the service #359  
+
+**20180913**
 * Upgraded to version 4.1.3 #365  
 
 **20180830**  
