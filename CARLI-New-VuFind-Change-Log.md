@@ -3,6 +3,7 @@
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
 **20181008**  
+* "Repeat search in I-Share catalog?" link added to No Results message in local catalogs #281  
 * "Select Item" box displayed when multiple volumes are available for requesting is now resizable by user #377  
 * Added Library Name for HathiTrust, CARLI eBooks, and Open Textbook Library holdings display #384  
 * Checked-in issues with Display in OPAC=YES no longer display in holdings when MFHD is suppressed #369  
