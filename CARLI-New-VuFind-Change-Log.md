@@ -2,6 +2,20 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20181008**  
+* "Select Item" box displayed when multiple volumes are available for requesting is now resizable by user #377  
+* Added Library Name for HathiTrust, CARLI eBooks, and Open Textbook Library holdings display #384  
+* Checked-in issues with Display in OPAC=YES no longer display in holdings when MFHD is suppressed #369  
+* AAA "On Hold" and "In Transit-On Hold" requests no longer able to be canceled by user #362  
+* Requests in the "Request Item" pop up box cannot be placed until all fields in the box are populated (so PICKUP_LOCATION_ID of zero is no longer generated) #347  
+* Improved Holdings tab display of $y, $z, and $3 data when there are multiple 856s in a single MFHD #341  
+* Checked Out Items page now show Location, Call Number, and serial Volume information of item #332  
+* Link text of electronic resources from Bib 856 fields standardized to "Get it online" on the Results page of local catalogs #234  
+* Only Bib 856 fields with first indicator 1, 4 or 7 AND second indicator 0 or 1 are included on the Results page of local catalogs #235  
+* Improved formatting of Bib 505 data in Table of Contents tab #155  
+* In I-Share catalog, HathiTrust, CARLI eBooks, and Open Textbook Library holdings now prioritized in list above libraries user isn't affiliated with #385  
+* **Due Date:** label changed to **Due:** and time display changed from military to AM/PM on Checked Out Items page #283  
+
 **20180925**  
 * Item status "Charged" now displays as "Checked Out" #344  
 * Items on the Checked Out Items page can now be sorted! #274  
