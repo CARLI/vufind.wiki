@@ -14,7 +14,6 @@ Numbers represent Issues in https://github.com/CARLI/vufind/issues
 * Link text of electronic resources from Bib 856 fields standardized to "Get it online" on the Results page of local catalogs #234  
 * Only Bib 856 fields with first indicator 1, 4 or 7 AND second indicator 0 or 1 are included on the Results page of local catalogs #235  
 * Improved formatting of Bib 505 data in Table of Contents tab #155  
-* In I-Share catalog, HathiTrust, CARLI eBooks, and Open Textbook Library holdings now prioritized in list above libraries user isn't affiliated with #385  
 * **Due Date:** label changed to **Due:** and time display changed from military to AM/PM on Checked Out Items page #283  
 
 **20180925**  
