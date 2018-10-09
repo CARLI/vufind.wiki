@@ -2,6 +2,9 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20181009**  
+* In I-Share catalog, HathiTrust, CARLI eBooks, and Open Textbook Library holdings now prioritized in list above libraries user isn't affiliated with #385  
+
 **20181008**  
 * "Repeat search in I-Share catalog?" link added to No Results message in local catalogs #281  
 * "Select Item" box displayed when multiple volumes are available for requesting is now resizable by user #377  
