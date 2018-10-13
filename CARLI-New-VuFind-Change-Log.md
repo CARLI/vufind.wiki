@@ -2,6 +2,10 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20181012**  
+* Added user's name to upper right hand corner when logged in so that it reads "Logged In As FirstName LastName" #117  
+* Change setting for location of "Most Recent Received Issues" in Holdings tab so issues now display with the MFHD they are attached to #150  
+
 **20181009**  
 * In I-Share catalog, HathiTrust, CARLI eBooks, and Open Textbook Library holdings now prioritized in list above libraries user isn't affiliated with #385  
 
