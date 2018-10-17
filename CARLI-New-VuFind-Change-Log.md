@@ -2,6 +2,11 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20181016**  
+* Made Title the default sort for Course Reserves search results #381  
+* Fixed missing renewal check boxes on Checked Out Items page in mobile view #336  
+* Reordered "Narrow Search" fields to put Format and Year of Publication at top of list #71, #219  
+
 **20181012**  
 * Added user's name to upper right hand corner when logged in so that it reads "Logged In As FirstName LastName" #117  
 * Change setting for location of "Most Recent Received Issues" in Holdings tab so issues now display with the MFHD they are attached to #150  
