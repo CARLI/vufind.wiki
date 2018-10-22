@@ -2,6 +2,10 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20181022**  
+* Cite/Text/Email/Export/Save options now appear under MFHDs without call numbers #379  
+* Multiple holdings are sorted alphabetically by location name #232  
+
 **20181016**  
 * Made Title the default sort for Course Reserves search results #381  
 * Fixed missing renewal check boxes on Checked Out Items page in mobile view #336  
