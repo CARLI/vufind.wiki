@@ -29,7 +29,7 @@ Numbers represent Issues in https://github.com/CARLI/vufind/issues
 * AAA "On Hold" and "In Transit-On Hold" requests no longer able to be canceled by user #362  
 * Requests in the "Request Item" pop up box cannot be placed until all fields in the box are populated (so PICKUP_LOCATION_ID of zero is no longer generated) #347  
 * Improved Holdings tab display of $y, $z, and $3 data when there are multiple 856s in a single MFHD #341  
-* Checked Out Items page now show Location, Call Number, and serial Volume information of item #332  
+* Checked Out Items page now shows Location, Call Number, and serial Volume information of item #332  
 * Link text of electronic resources from Bib 856 fields standardized to "Get it online" on the Results page of local catalogs #234  
 * Only Bib 856 fields with first indicator 1, 4 or 7 AND second indicator 0 or 1 are included on the Results page of local catalogs #235  
 * Improved formatting of Bib 505 data in Table of Contents tab #155  
