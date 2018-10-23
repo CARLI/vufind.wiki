@@ -2,6 +2,9 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20181023**  
+* The Checked Out Items page now displays all item statuses and highlights Items that are Overdue, Lost, or Recalled #337  
+
 **20181022**  
 * Cite/Text/Email/Export/Save options now appear under MFHDs without call numbers #379  
 * Multiple holdings are sorted alphabetically by location name #232  
