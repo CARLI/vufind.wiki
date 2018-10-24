@@ -58,7 +58,7 @@ Numbers represent Issues in https://github.com/CARLI/vufind/issues
 * Problem fixed in Internet Explorer browser that caused individual item requestability checks to be stuck in "Checking..." #373  
 
 **20180827**  
-* [Phase 2 of Request functionality enhancements](https://www.carli.illinois.edu/improved-request-functionality-phase-2-new-vufind-catalog) #43  
+* [Phase 2 of Request functionality enhancements](https://www.carli.illinois.edu/improved-request-functionality-phase-2-new-vufind-catalog) #43, #323  
 
 **20180823**  
 * New Items list increased from 200 to 1000 items #321  
