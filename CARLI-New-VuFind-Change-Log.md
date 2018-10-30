@@ -2,6 +2,9 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20181030**  
+* Course Reserves functionality improved now showing Department, Course, and Instructor in results lists (if applicable) and new search and facets capabilities #252  
+
 **20181023**  
 * The Checked Out Items page now displays all item statuses and highlights Items that are Overdue, Lost, or Recalled #337  
 
