@@ -2,6 +2,10 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20181031**  
+* In the "Cite This" pop up box, improved text warning users that the citations displays are guidelines only #159  
+* Removed text "Ask at Circulation" from default wording about Reserves #191  
+
 **20181030**  
 * Course Reserves functionality improved now showing Department, Course, and Instructor in results lists (if applicable) and new search and facets capabilities #252  
 
