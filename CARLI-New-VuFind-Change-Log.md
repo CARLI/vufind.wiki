@@ -3,7 +3,7 @@
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
 **20181114**  
-* Summaries from Syndetic Solution subscriptions now display in the Description tab #113  
+* Summaries from Syndetic Solutions subscriptions now display in the Description tab #113  
 * Table of Contents data from Syndetic Solutions subscriptions now display in the Table of Contents tab #114  
 * Single sign-on users are now returned to the page they were on before logging in; additional pop-ups added to remind users to log in before checking for availability or Requesting an item #392  
 
