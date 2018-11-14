@@ -2,6 +2,11 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20181114**  
+* Summaries from Syndetic Solution subscriptions now display in the Description tab #113  
+* Table of Contents data from Syndetic Solutions subscriptions now display in the Table of Contents tab #114  
+* Single sign-on users are now returned to the page they were on before logging in; additional pop-ups added to remind users to log in before checking for availability or Requesting an item #392  
+
 **20181031**  
 * In the "Cite This" pop up box, improved text warning users that the citations displays are guidelines only #159  
 * Removed text "Ask at Circulation" from default wording about Reserves #191  
