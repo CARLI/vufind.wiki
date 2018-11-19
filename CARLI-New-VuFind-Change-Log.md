@@ -2,6 +2,9 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20181119**  
+* Note that content is provided by Syndetic Solutions added to Author Notes and Reviews #112  
+
 **20181114**  
 * The date information displayed for items on the Requested Items page are now accurate and labeled according to the stage the item is in #277  
 * Unfilled call slips that are not yet promoted or archived no longer display the cancel checkbox #388  
