@@ -2,6 +2,9 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20181205**  
+* Display 520$c in Summary notes #243  
+
 **20181126**  
 * Enabled sorting on the Requested Items page by request status or title #393  
 * Added "Results for" function with "Show local catalog results only" or "Show all Libraries" #326  
