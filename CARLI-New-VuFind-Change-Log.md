@@ -5,6 +5,7 @@ Numbers represent Issues in https://github.com/CARLI/vufind/issues
 **20181212**  
 * When there are multiple call numbers or multiple locations, the results list now shows text "Click for details" that is a link to the Holdings tab of the record #349  
 * New Preference setting in the Profile section of Your Account allows users to select a Preferred Pick-Up Library and Location that is not their home library #284  
+* Enabled linking to all items in Saved Lists, even when they are in different catalog views from the one you are currently in #378  
 
 **20181205**  
 * Display 520$c in Summary notes #243  
