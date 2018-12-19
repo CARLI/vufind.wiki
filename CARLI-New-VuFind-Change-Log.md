@@ -2,6 +2,9 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20181218**  
+* When a MFHD has multiple 856 fields and multiple Items attached, the 856 fields now display once per MFHD rather than once per Item #395  
+
 **20181212**  
 * When there are multiple call numbers or multiple locations, the results list now shows text "Click for details" that is a link to the Holdings tab of the record #349  
 * New Preference setting in the Profile section of Your Account allows users to select a Preferred Pick-Up Library and Location that is not their home library #284  
