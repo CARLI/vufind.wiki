@@ -2,6 +2,9 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20190111**  
+* Added several new MARC fields/subfields to display on the Description tab in Phase 1 of #265  
+
 **20181218**  
 * When a MFHD has multiple 856 fields and multiple Items attached, the 856 fields now display once per MFHD rather than once per Item #395  
 
