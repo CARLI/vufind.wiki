@@ -9,7 +9,7 @@ _Local and I-Share union catalog:_
 100$abcdefgjklnpqtu, 110$abcdefgklnpqru, 111$acdefgjklnpqtu, 130$adfghklmnoprst, 240$adfghklmnoprs, 255$abcedfg, 380$a3, 381$a, 382$abdenprstv3, 383$abcde3, 384$a3, 385$am3, 386$aim3, 440$n, 500$3, 502$abcdgo, 506$bcedf, 510$abc3, 511$a, 515$a, 518$adop3, 521$3, 538$3, 546$ab3, 550$a, 555$bcdu3, 581$a3, 586$3, 773$abdghikmnopqrstuxyz3, 830$n  
 
 _Local only:_   
-501$a, 524$a3, 525$a, 533$a, 538$3, 540$abcdu3, 541$abcdefno3, 544$abcden3, 545$abu, 546$ab3, 550$a, 555$bcdu3, 561$a3, 562$abcd3, 563$a3, 590$a3, 591-599$a, 581$a3, 583$abcdefhijklnouz3, 585$a3  
+501$a, 524$a3, 525$a, 533$a, 540$abcdu3, 541$abcdefno3, 544$abcden3, 545$abu, 561$a3, 562$abcd3, 563$a3, 583$abcdefhijklnouz3, 585$a3, 590$a3, 591-599$a  
 
 **20181218**  
 * When a MFHD has multiple 856 fields and multiple Items attached, the 856 fields now display once per MFHD rather than once per Item #395  
