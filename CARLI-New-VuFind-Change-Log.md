@@ -2,6 +2,14 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20190116**  
+* 245$np now display on the Results page #136  
+* The qualifier information in 020$q now displays in the Description tab #400   
+
+**20190115**  
+* New "Description of Work" field containing MARC fields 344$abcedfgh, 345$ab3, and 346$ab3, and a new "Digital Characteristics" field with MARC field 347$abcedf were added #398  
+* Local subjects in field 690 now display in local catalogs only #399  
+
 **20190111**  
 * Added several new MARC fields/subfields to display on the Description tab in Phase 1 of #265  
 
