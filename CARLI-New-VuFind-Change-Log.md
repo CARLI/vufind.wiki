@@ -2,6 +2,10 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20190129**  
+* All Bib 856 fields now display on the record page and have labels specific to their indicators #401  
+* MFHD 856 fields in the Holdings tab now have labels specific to their indicators #401  
+
 **20190116**  
 * 245$np now display on the Results page #136  
 * The qualifier information in 020$q now displays in the Description tab #400   
