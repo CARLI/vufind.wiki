@@ -2,6 +2,12 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20190221**  
+* "Description of Work" field moved from Description tab to single record page #403  
+
+**20190213**  
+* Credits field (MARC 508 field) added to local and uc catalogs #402  
+
 **20190129**  
 * All Bib 856 fields now display on the record page and have labels specific to their indicators #401  
 * MFHD 856 fields in the Holdings tab now have labels specific to their indicators #401  
