@@ -4,6 +4,8 @@ Numbers represent Issues in https://github.com/CARLI/vufind/issues
 
 **20190221**  
 * "Description of Work" field moved from Description tab to single record page #403  
+* "Most Recent Received Issues" section no longer display after the first Item in Holdings tab #405  
+* I-Share logo in headers of I-Share catalog views now links to the choose-a-library splash page #404  
 
 **20190213**  
 * Credits field (MARC 508 field) added to local and uc catalogs #402  
