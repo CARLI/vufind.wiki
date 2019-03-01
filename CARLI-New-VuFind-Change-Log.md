@@ -2,6 +2,10 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20190228**  
+* Display enhancements to MFHD data in the Holdings tab: captions now display with the enumeration data; MFHD notes fields 506, 538, 541 (first indicator 1 only), 561, 562, 563, 583, 843, and 845 now display with custom labels; Supplements and Indexes now display with labels; 866 fields display with label "Library Has (Volumes)" and 853/863 fields display with label "Library Has (Summary)"; 863$z data now display; 863 second indicators 2 or 3 now suppress display of lines #355  
+* Email addresses, Permanent addresses, and Temporary addresses currently in effect now display in Your Account Profile #199  
+
 **20190221**  
 * "Description of Work" field moved from Description tab to single record page #403  
 * "Most Recent Received Issues" section no longer display after the first Item in Holdings tab #405  
