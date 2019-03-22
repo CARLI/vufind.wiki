@@ -2,6 +2,12 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20190322**  
+* Now display MFHD 852$t copy number when no Items attached #397  
+
+**20190321**  
+* Fix bug where default library pick-up location was sometimes not being honored during UB requests #406
+
 **20190228**  
 * Display enhancements to MFHD data in the Holdings tab: #193, #355  
 > * Captions now display with the enumeration data  
