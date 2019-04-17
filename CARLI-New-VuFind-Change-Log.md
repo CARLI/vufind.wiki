@@ -2,6 +2,9 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20190415**  
+* Automatic retrieval of author information from Wikipedia improved to reduce false hits #276  
+
 **20190322**  
 * Now display MFHD 852$t copy number when no Items attached #397  
 
