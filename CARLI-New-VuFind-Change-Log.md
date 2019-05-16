@@ -8,7 +8,7 @@ Numbers represent Issues in https://github.com/CARLI/vufind/issues
 * Labels and placement of 260/264 data now determined by indicator #368  
 * Date sorting and searching now includes 008[07-10] date as well as all 260/264 $c dates #368  
 * 880 vernacular data now searchable by Title and Author search types #340  
-* 041$h removed from index #340  
+* 041$h removed from index for language #340  
 * Other small index adjustments #340  
 * CARLI Custom Formats expanded to include DVD and Blu-Ray #390  
 * Adjustments made to search specifications to try to facilitate "known item" searching and eliminate excessive stemming (for example, results for "anime" in a search for "animals") #57, #382  
