@@ -5,7 +5,7 @@ Numbers represent Issues in https://github.com/CARLI/vufind/issues
 **20190513**  
 * 880 vernacular data now displaying for Title, Main Author, Corporate Author, Other Author, Published, and Series  #308
 * Author roles greatly expanded to allow searching and display of author data in 100/700/800 fields
-* Labels and placement of data in 260/264 fields now determined by indicator #368  
+* Labels and placement of 260/264 data now determined by indicator #368  
 * Date sorting and searching now includes 008[07-10] date as well as 260/264 $c #368  
 * 880 vernacular data now searchable by Title and Author search types #340  
 * 041$h removed from index #340  
