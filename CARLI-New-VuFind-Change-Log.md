@@ -11,6 +11,7 @@ Numbers represent Issues in https://github.com/CARLI/vufind/issues
 * 041$h removed from index #340  
 * Other small index adjustments #340  
 * CARLI Custom Formats expanded to include DVD and Blu-Ray #390  
+* Adjustments made to search specifications to try to facilitate "known item" searching and eliminate excessive stemming (for example, results for "anime" in a search for "animals") #57, #382  
 
 **20190415**  
 * Automatic retrieval of author information from Wikipedia improved to reduce false hits #276  
