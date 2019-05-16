@@ -10,6 +10,7 @@ Numbers represent Issues in https://github.com/CARLI/vufind/issues
 * 880 vernacular data now searchable by Title and Author search types #340  
 * 041$h removed from index for language #340  
 * Other small index adjustments #340  
+* 024$a UPC data indexed to facilitate Syndetic Solutions cover images displays #409  
 * CARLI Custom Formats expanded to include DVD and Blu-Ray #390  
 * Adjustments made to search specifications to try to facilitate "known item" searching and eliminate excessive stemming (for example, results for "anime" in a search for "animals") #57, #382  
 
