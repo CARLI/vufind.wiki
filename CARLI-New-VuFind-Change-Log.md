@@ -2,6 +2,10 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20190516**  
+* New "Narrow Search" option to Exclude Government Publications #94  
+* New "Results per Page" option allow user to choose 10, 20, 40, or 60 results per page on search results and course reserves #391  
+
 **20190513**  
 * 880 vernacular data now displaying for Title, Main Author, Corporate Author, Other Author, Published, and Series  #308
 * Author roles greatly expanded to allow searching and display of author data in 100/700/800 fields
