@@ -4,10 +4,10 @@ Numbers represent Issues in https://github.com/CARLI/vufind/issues
 
 **20190516**  
 * New "Narrow Search" option to Exclude Government Publications #94  
-* New "Results per Page" option allow user to choose 10, 20, 40, or 60 results per page on search results and course reserves #391  
+* New "Results per Page" option allows user to choose 10, 20, 40, or 60 results per page on search results and course reserves #391  
 
 **20190513**  
-* 880 vernacular data now displaying for Title, Main Author, Corporate Author, Other Author, Published, and Series  #308
+* 880 vernacular data display for Title, Main Author, Corporate Author, Other Author, Published, and Series  #308
 * Author roles ($e) greatly expanded to allow searching and display of author data in 100/700/800 fields
 * Labels and placement of 260/264 data now determined by indicator #368  
 * Date sorting and searching now includes 008[07-10] date as well as all 260/264 $c dates #368  
@@ -16,7 +16,7 @@ Numbers represent Issues in https://github.com/CARLI/vufind/issues
 * Other small index adjustments #340  
 * 024$a UPC data indexed to facilitate Syndetic Solutions cover images displays #409  
 * CARLI Custom Formats expanded to include DVD and Blu-Ray #390  
-* Adjustments made to search specifications to try to facilitate "known item" searching and eliminate excessive stemming (for example, results for "anime" in a search for "animals") #57, #382  
+* Adjustments made to search specifications to try to facilitate "known item" searching and reduce excessive stemming (for example, results for "anime" in a search for "animals") #57, #382  
 
 **20190415**  
 * Automatic retrieval of author information from Wikipedia improved to reduce false hits #276  
