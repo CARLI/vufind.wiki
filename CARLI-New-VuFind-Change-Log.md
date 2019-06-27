@@ -2,6 +2,11 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20190627**  
+* MARC 362 data now displays in Description tab #410  
+* MARC 382 subfields r, s, and t, no longer display in Description of Work field #408  
+* Additional cellular carriers added to the "Text this" function #411  
+
 **20190516**  
 * New "Narrow Search" option to Exclude Government Publications #94  
 * New "Results per Page" option allows user to choose 10, 20, 40, or 60 results per page on search results and course reserves #391  
