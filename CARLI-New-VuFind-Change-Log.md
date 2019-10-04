@@ -2,6 +2,13 @@
 
 Numbers represent Issues in https://github.com/CARLI/vufind/issues  
 
+**20190905**  
+* Fixed bug in which phrase searching with quotation marks and applying the "Hide eresources to which I don't have access" filter caused zero results #416  
+* Updated menu links in WebVoyage to point to New VuFind instead of VuFind 0.6 #417 (related to #288)  
+
+**20190904**  
+* Syndetic Solutions subscriptions updated for FY20 #415  
+
 **20190627**  
 * MARC 362 data now displays in Description tab #410  
 * MARC 382 subfields r, s, and t, no longer display in Description of Work field #408  
